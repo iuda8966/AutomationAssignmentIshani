@@ -14,6 +14,7 @@ public class HomePage extends BasePage{
 
 
 public void  enterProductName(String productName){
+    BasePage.syscoLabUI.isDisplayed(serachProductText);
     BasePage.syscoLabUI.sendKeys(serachProductText,productName);
 
 }

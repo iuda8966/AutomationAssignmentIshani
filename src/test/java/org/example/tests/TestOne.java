@@ -6,6 +6,7 @@ import org.example.pages.BasePage;
 import org.example.util.TestBase;
 import org.testng.Assert;
 import org.testng.ITestContext;
+import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 
@@ -26,8 +27,13 @@ public class TestOne extends TestBase {
         Assert.assertEquals(Results.verifyResultsPage(),"Results");
         Results.selectTargetProduct();
         Assert.assertEquals(Results.getPrice(),"S$96.16");
-        BasePage.quitApplication();
 
+
+    }
+
+    @AfterClass
+    public void quitApplication(){
+        BasePage.quitApplication();
     }
 
 
