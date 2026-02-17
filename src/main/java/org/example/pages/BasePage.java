@@ -7,6 +7,10 @@ import org.example.common.Constants;
 public class BasePage {
     static SyscoLabUI syscoLabUI;
 
+    BasePage() {
+
+    }
+
     public static void loadApplication() {
         syscoLabUI = new SyscoLabWUI(Constants.BROWSER);
         syscoLabUI.maximizeWindow();
@@ -14,6 +18,7 @@ public class BasePage {
         syscoLabUI.setTimeOut(45);
 
     }
+
     public static void quitApplication() {
         if (BasePage.syscoLabUI != null)
             BasePage.syscoLabUI.quit();

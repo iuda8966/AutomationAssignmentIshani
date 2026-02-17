@@ -1,22 +1,21 @@
 package org.example.functions;
 
-import org.example.pages.HomePage;
 import org.example.pages.ResultsPage;
 
 public class Results {
+    static ResultsPage resultsPage = new ResultsPage();
 
-    static ResultsPage resultsPage=new ResultsPage();
+    private Results() {
 
-    public static String verifyResultsPage(){
-       return resultsPage.getPageTitle();
     }
 
-    public static void selectTargetProduct(){
-        resultsPage.selectproduct();
+    public static String verifyResultsPage() {
+        return resultsPage.getPageTitle();
     }
 
-    public static String getPrice(){
-        return resultsPage.getPrice();
+    public static void selectTargetProduct(String productName) {
+        resultsPage.selectproduct(productName);
     }
+
 
 }
